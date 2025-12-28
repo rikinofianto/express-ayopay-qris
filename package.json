@@ -1,0 +1,20 @@
+{
+  "name": "qris-ayopay",
+  "version": "1.0.0",
+  "main": "src/app.js",
+  "scripts": {
+    "start": "node src/app.js",
+    "dev": "node --watch src/app.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": ["qris", "ayolinx", "payment"],
+  "author": "",
+  "license": "ISC",
+  "description": "QRIS Ayolinx Testing Service for Sandbox Environment",
+  "dependencies": {
+    "axios": "^1.13.2",
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1",
+    "moment-timezone": "^0.6.0"
+  }
+}
